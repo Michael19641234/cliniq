@@ -1,0 +1,72 @@
+# Render Blueprint for ClinIQ (Django + FastAPI ML service + React static
+# site + Postgres), all on the free tier. Service names below assume
+# "cliniq-ml"/"cliniq-backend"/"cliniq-frontend" are available on Render;
+# if any are already taken, Render appends a random suffix to the actual
+# assigned *.onrender.com URL, and the cross-service env vars referencing
+# these exact hostnames (DJANGO_ALLOWED_HOSTS, DJANGO_CORS_ALLOWED_ORIGINS,
+# FASTAPI_ML_URL, VITE_API_BASE_URL) will need a one-time manual fix in the
+# Render dashboard to match. VAPID_PUBLIC_KEY/VAPID_PRIVATE_KEY are marked
+# sync: false (Render will prompt for them at first deploy) rather than
+# committing real key material into this file.
+databases:
+  - name: cliniq-db
+    plan: free
+    databaseName: cliniq
+    user: cliniq
+
+services:
+  - type: web
+    name: cliniq-ml
+    runtime: docker
+    dockerfilePath: ./cdss-ml/Dockerfile
+    dockerContext: ./cdss-ml
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: MODEL_DIR
+        value: /app/model
+
+  - type: web
+    name: cliniq-backend
+    runtime: docker
+    dockerfilePath: ./cdss-backend/Dockerfile
+    dockerContext: ./cdss-backend
+    plan: free
+    healthCheckPath: /api/health/
+    envVars:
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+      - key: DJANGO_DEBUG
+        value: "false"
+      - key: DJANGO_ALLOWED_HOSTS
+        value: cliniq-backend.onrender.com
+      - key: DJANGO_CORS_ALLOWED_ORIGINS
+        value: https://cliniq-frontend.onrender.com,http://localhost,https://localhost
+      - key: DATABASE_URL
+        fromDatabase:
+          name: cliniq-db
+          property: connectionString
+      # Render appends a random suffix if "cliniq-ml" is already taken, so
+      # this may need a one-time manual fix in the Render dashboard after
+      # first deploy to match the ml service's actual assigned URL.
+      - key: FASTAPI_ML_URL
+        value: https://cliniq-ml.onrender.com
+      - key: VAPID_PUBLIC_KEY
+        sync: false
+      - key: VAPID_PRIVATE_KEY
+        sync: false
+      - key: VAPID_CONTACT_EMAIL
+        value: admin@cliniq.test
+
+  - type: web
+    name: cliniq-frontend
+    runtime: static
+    buildCommand: cd cdss-frontend && npm install && npm run build
+    staticPublishPath: cdss-frontend/dist
+    envVars:
+      - key: VITE_API_BASE_URL
+        value: https://cliniq-backend.onrender.com/api
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

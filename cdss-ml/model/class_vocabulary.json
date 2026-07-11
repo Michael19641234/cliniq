@@ -1,0 +1,198 @@
+{
+  "0": {
+    "disease_label": "Malaria",
+    "icd10_code": "B54"
+  },
+  "1": {
+    "disease_label": "Cholera",
+    "icd10_code": "A00"
+  },
+  "2": {
+    "disease_label": "Typhoid fever",
+    "icd10_code": "A01.0"
+  },
+  "3": {
+    "disease_label": "Dengue fever",
+    "icd10_code": "A90"
+  },
+  "4": {
+    "disease_label": "Yellow fever",
+    "icd10_code": "A95"
+  },
+  "5": {
+    "disease_label": "Measles",
+    "icd10_code": "B05"
+  },
+  "6": {
+    "disease_label": "Bacterial meningitis",
+    "icd10_code": "G00"
+  },
+  "7": {
+    "disease_label": "Tuberculosis",
+    "icd10_code": "A15"
+  },
+  "8": {
+    "disease_label": "Schistosomiasis",
+    "icd10_code": "B65"
+  },
+  "9": {
+    "disease_label": "Hepatitis A",
+    "icd10_code": "B15"
+  },
+  "10": {
+    "disease_label": "Hepatitis B",
+    "icd10_code": "B16"
+  },
+  "11": {
+    "disease_label": "Lymphatic filariasis",
+    "icd10_code": "B74"
+  },
+  "12": {
+    "disease_label": "Shigellosis",
+    "icd10_code": "A03"
+  },
+  "13": {
+    "disease_label": "HIV-related opportunistic illness",
+    "icd10_code": "B20"
+  },
+  "14": {
+    "disease_label": "Severe acute malnutrition",
+    "icd10_code": "E43"
+  },
+  "15": {
+    "disease_label": "Sickle cell crisis",
+    "icd10_code": "D57.0"
+  },
+  "16": {
+    "disease_label": "Rabies",
+    "icd10_code": "A82"
+  },
+  "17": {
+    "disease_label": "Leptospirosis",
+    "icd10_code": "A27"
+  },
+  "18": {
+    "disease_label": "Brucellosis",
+    "icd10_code": "A23"
+  },
+  "19": {
+    "disease_label": "Onchocerciasis",
+    "icd10_code": "B73"
+  },
+  "20": {
+    "disease_label": "Whooping cough",
+    "icd10_code": "A37"
+  },
+  "21": {
+    "disease_label": "Chickenpox",
+    "icd10_code": "B01"
+  },
+  "22": {
+    "disease_label": "Herpes zoster",
+    "icd10_code": "B02"
+  },
+  "23": {
+    "disease_label": "Influenza",
+    "icd10_code": "J10"
+  },
+  "24": {
+    "disease_label": "Common cold",
+    "icd10_code": "J00"
+  },
+  "25": {
+    "disease_label": "Pneumonia",
+    "icd10_code": "J18"
+  },
+  "26": {
+    "disease_label": "Bronchitis",
+    "icd10_code": "J20"
+  },
+  "27": {
+    "disease_label": "Asthma",
+    "icd10_code": "J45"
+  },
+  "28": {
+    "disease_label": "Urinary tract infection",
+    "icd10_code": "N39"
+  },
+  "29": {
+    "disease_label": "Gastroenteritis",
+    "icd10_code": "A09"
+  },
+  "30": {
+    "disease_label": "Migraine",
+    "icd10_code": "G43"
+  },
+  "31": {
+    "disease_label": "Tension headache",
+    "icd10_code": "G44"
+  },
+  "32": {
+    "disease_label": "Acute sinusitis",
+    "icd10_code": "J01"
+  },
+  "33": {
+    "disease_label": "Pharyngitis",
+    "icd10_code": "J02"
+  },
+  "34": {
+    "disease_label": "Otitis media",
+    "icd10_code": "H66"
+  },
+  "35": {
+    "disease_label": "Conjunctivitis",
+    "icd10_code": "H10"
+  },
+  "36": {
+    "disease_label": "Allergic rhinitis",
+    "icd10_code": "J30"
+  },
+  "37": {
+    "disease_label": "Anemia",
+    "icd10_code": "D64"
+  },
+  "38": {
+    "disease_label": "Appendicitis",
+    "icd10_code": "K35"
+  },
+  "39": {
+    "disease_label": "Cellulitis",
+    "icd10_code": "L03"
+  },
+  "40": {
+    "disease_label": "Hypertension",
+    "icd10_code": "I10"
+  },
+  "41": {
+    "disease_label": "Type 2 diabetes mellitus",
+    "icd10_code": "E11"
+  },
+  "42": {
+    "disease_label": "Type 1 diabetes mellitus",
+    "icd10_code": "E10"
+  },
+  "43": {
+    "disease_label": "Hypothyroidism",
+    "icd10_code": "E03"
+  },
+  "44": {
+    "disease_label": "Hyperthyroidism",
+    "icd10_code": "E05"
+  },
+  "45": {
+    "disease_label": "COPD exacerbation",
+    "icd10_code": "J44"
+  },
+  "46": {
+    "disease_label": "Depression",
+    "icd10_code": "F32"
+  },
+  "47": {
+    "disease_label": "Generalized anxiety disorder",
+    "icd10_code": "F41.1"
+  },
+  "48": {
+    "disease_label": "Osteoarthritis",
+    "icd10_code": "M19"
+  }
+}

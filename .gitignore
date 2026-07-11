@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Django
+cdss-backend/db.sqlite3
+cdss-backend/staticfiles/*
+!cdss-backend/staticfiles/.gitkeep
+
+# Node / React
+node_modules/
+cdss-frontend/dist/
+
+# Capacitor Android (regenerable build output; the native project itself
+# under cdss-frontend/android/ IS committed)
+cdss-frontend/android/**/build/
+cdss-frontend/android/.gradle/
+cdss-frontend/android/local.properties
+cdss-frontend/android/app/release/
+cdss-frontend/android/app/debug/
+*.apk
+*.aab
+
+# ML training data (not needed at inference time; the trained model
+# artifacts in cdss-ml/model/ ARE committed -- ~64MB total, needed for the
+# deployed service to work without a training step in the deploy pipeline).
+cdss-ml/data/
+
+# Env
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code harness runtime state
+.claude/scheduled_tasks.lock

@@ -1,0 +1,8 @@
+{
+  "appId": "com.cliniq.app",
+  "appName": "ClinIQ",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http"
+  }
+}

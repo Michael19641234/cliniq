@@ -1,0 +1,41 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "fastapi-ml",
+      "runtimeExecutable": "C:\\Users\\X421\\Downloads\\CDSS\\cdss-ml\\.venv\\Scripts\\python.exe",
+      "runtimeArgs": ["-m", "uvicorn", "main:app", "--port", "8002"],
+      "cwd": "C:\\Users\\X421\\Downloads\\CDSS\\cdss-ml",
+      "port": 8002
+    },
+    {
+      "name": "django-backend",
+      "runtimeExecutable": "C:\\Users\\X421\\Downloads\\CDSS\\cdss-backend\\.venv\\Scripts\\python.exe",
+      "runtimeArgs": ["manage.py", "runserver", "0.0.0.0:8000"],
+      "cwd": "C:\\Users\\X421\\Downloads\\CDSS\\cdss-backend",
+      "port": 8000
+    },
+    {
+      "name": "react-frontend",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--", "--port", "5173"],
+      "cwd": "C:\\Users\\X421\\Downloads\\CDSS\\cdss-frontend",
+      "port": 5173
+    },
+    {
+      "name": "react-frontend-verify",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "C:\\Users\\X421\\Downloads\\CDSS\\cdss-frontend",
+      "port": 5174,
+      "autoPort": true
+    },
+    {
+      "name": "react-frontend-pwa-preview",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "preview", "--", "--port", "4173"],
+      "cwd": "C:\\Users\\X421\\Downloads\\CDSS\\cdss-frontend",
+      "port": 4173
+    }
+  ]
+}
